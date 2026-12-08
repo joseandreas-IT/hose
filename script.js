@@ -29,7 +29,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // 3. Tab interaktif untuk Program Studi ITB Carnegie
+  // 3. Tab interaktif untuk Program Studi ITB Carnegie Campus
   const tabButtons = document.querySelectorAll(".tab-btn");
   const tabPanels = document.querySelectorAll(".tab-panel");
 
@@ -131,8 +131,8 @@ document.addEventListener("DOMContentLoaded", () => {
   const openOfficialPoster = () =>
     openLightbox(
       "assets/itbc-intake-2027.jpg",
-      "Poster Resmi ITB Carnegie Intake 2027/2028 50% Scholarship",
-      "Poster Resmi ITB Carnegie — Intake 2027/2028 (Beasiswa 50%)"
+      "Poster Resmi ITB Carnegie Campus Intake 2027/2028 50% Scholarship",
+      "Poster Resmi ITB Carnegie Campus — Intake 2027/2028 (Beasiswa 50%)"
     );
 
   if (openPosterBtn) openPosterBtn.addEventListener("click", openOfficialPoster);
